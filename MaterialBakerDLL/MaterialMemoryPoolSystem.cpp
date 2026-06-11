@@ -1,4 +1,5 @@
 #include "MaterialMemoryPoolSystem.h"
+#include "VulkanError.h"
 
 MaterialMemoryPoolSystem& materialMemoryPoolSystem = MaterialMemoryPoolSystem::Get();
 

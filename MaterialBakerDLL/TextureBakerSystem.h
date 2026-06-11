@@ -1,7 +1,7 @@
 #pragma once
 #include "DLL.h"
-#include <TextureSystem.h>
-#include <MaterialSystem.h>
+#include "TextureSystem.h"
+#include "MaterialSystem.h"
 #include <ktx/include/ktx.h>
 #include <ktx/include/ktxvulkan.h>
 #include <lodepng.h>

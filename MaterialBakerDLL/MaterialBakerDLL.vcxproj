@@ -71,7 +71,7 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <IncludePath>$(SolutionDir)External\VulkanMemoryAllocator\include;$(SolutionDir)External\json\include;$(SolutionDir)\External\stb;$(SolutionDir)\External\glfw;C:\VulkanSDK\1.4.328.1\Include;$(SolutionDir)External\ktx\include;$(SolutionDir)External\glm;$(IncludePath)</IncludePath>
+    <IncludePath>$(SolutionDir)\External\stb;$(SolutionDir)External\SPIRV-Reflect;$(SolutionDir)External\VulkanMemoryAllocator\include;$(SolutionDir)External\json\include;$(SolutionDir)\External\glfw;C:\VulkanSDK\1.4.328.1\Include;$(SolutionDir)External\ktx\include;$(SolutionDir)External\glm;$(IncludePath)</IncludePath>
     <LibraryPath>$(SolutionDir)External\ktx\Release;C:\VulkanSDK\1.4.328.1\Lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
@@ -147,9 +147,17 @@
   <ItemGroup>
     <ClCompile Include="BufferSystem.cpp" />
     <ClCompile Include="ConfigSystem.cpp" />
+    <ClCompile Include="FileSystem.cpp" />
+    <ClCompile Include="from_json.cpp" />
     <ClCompile Include="MaterialBakerSystem.cpp" />
     <ClCompile Include="MaterialMemoryPoolSystem.cpp" />
+    <ClCompile Include="MaterialSystem.cpp" />
     <ClCompile Include="MemorySystem.cpp" />
+    <ClCompile Include="Platform.cpp" />
+    <ClCompile Include="PushConstantRegistry.cpp" />
+    <ClCompile Include="RenderSystem.cpp" />
+    <ClCompile Include="ShaderSystem.cpp" />
+    <ClCompile Include="TextureSystem.cpp" />
     <ClCompile Include="TextureBakerSystem.cpp" />
     <ClCompile Include="TextureSamplers.cpp" />
     <ClCompile Include="VkGuid.cpp" />
@@ -159,17 +167,25 @@
     <ClInclude Include="BufferSystem.h" />
     <ClInclude Include="ConfigSystem.h" />
     <ClInclude Include="DLL.h" />
+    <ClInclude Include="FileSystem.h" />
+    <ClInclude Include="from_json.h" />
     <ClInclude Include="MaterialBakerSystem.h" />
     <ClInclude Include="MaterialMemoryPoolSystem.h" />
+    <ClInclude Include="MaterialSystem.h" />
     <ClInclude Include="MemorySystem.h" />
-    <ClInclude Include="Texture.h" />
+    <ClInclude Include="Pixel.h" />
+    <ClInclude Include="Platform.h" />
+    <ClInclude Include="PushConstantRegistry.h" />
+    <ClInclude Include="RenderEnum.h" />
+    <ClInclude Include="RenderStruct.h" />
+    <ClInclude Include="RenderSystem.h" />
+    <ClInclude Include="ShaderSystem.h" />
+    <ClInclude Include="TextureSystem.h" />
     <ClInclude Include="TextureBakerSystem.h" />
     <ClInclude Include="TextureSamplers.h" />
     <ClInclude Include="TypeDef.h" />
     <ClInclude Include="VkGuid.h" />
     <ClInclude Include="VulkanError.h" />
-    <ClInclude Include="VulkanPipeline.h" />
-    <ClInclude Include="VulkanRenderPass.h" />
     <ClInclude Include="VulkanSystem.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

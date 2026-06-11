@@ -1,8 +1,20 @@
 #pragma once
-#include "DLL.h"
-#include "TypeDef.h"
+#include "Platform.h"
 #include "BufferSystem.h"
+#include "RenderStruct.h"
 #include "MaterialMemoryPoolSystem.h"
+
+struct TextureMetadataHeader
+{
+    uint32 Width = 0;
+    uint32 Height = 0;
+    uint32 Depth = 0;
+    uint32 MipLevels = 1;
+    uint32 LayerCount = 1; // 1 = 2D, 6 = Cubemap
+    uint32 Format = 1;
+    uint32 Type = 0; // 0 = 2D, 1 = Cube
+    uint32 ArrayIndex = 0; // Index into the correct sampler array
+};
 
 enum MaterialBakerMemoryPoolTypes
 {

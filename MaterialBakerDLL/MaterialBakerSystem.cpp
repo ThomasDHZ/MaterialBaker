@@ -1,12 +1,13 @@
 #include "MaterialBakerSystem.h"
-#include <EngineConfigSystem.h>
-#include <TextureSystem.h>
-#include <ShaderSystem.h>
-#include <FileSystem.h>
+#include "ConfigSystem.h"
+#include "TextureSystem.h"
+#include "ShaderSystem.h"
 #include "MaterialMemoryPoolSystem.h"
-#include <from_json.h>
+#include "from_json.h"
 #include <regex>
 #include "TextureSamplers.h"
+#include "FileSystem.h"
+#include "RenderSystem.h"
 
 MaterialBakerSystem& materialBakerSystem = MaterialBakerSystem::Get();
 
@@ -18,7 +19,6 @@ void MaterialBakerSystem::Run()
     Vector<String> ext = { "json" };
     Vector<String> materialFiles = fileSystem.GetFilesFromDirectory(configSystem.MaterialSourceDirectory.c_str(), ext);
     shaderSystem.LoadShaderPipelineStructPrototypes(Vector<String>{configSystem.TextureAssetRenderer});
-    renderSystem.UsingMaterialBaker = true;
     for (auto& materialPath : materialFiles)
     {
         std::filesystem::path src = materialPath;

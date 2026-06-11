@@ -1,10 +1,9 @@
 #pragma once
 #include "DLL.h"
 #include "TypeDef.h"
-#include "Texture.h"
-#include "VulkanPipeline.h"
-#include "VulkanRenderPass.h"
+#include "TextureSystem.h"
 #include <vulkan/vulkan.h>
+#include "RenderStruct.h"
 #include "TextureBakerSystem.h"
 
 class MaterialBakerSystem
