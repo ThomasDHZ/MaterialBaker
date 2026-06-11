@@ -1,7 +1,8 @@
 #pragma once
-#include <DLL.h>
-#include "Platform.h"
-#include "MemoryPoolSystem.h"
+#include "DLL.h"
+#include "TypeDef.h"
+#include "BufferSystem.h"
+#include "MaterialMemoryPoolSystem.h"
 
 enum MaterialBakerMemoryPoolTypes
 {
@@ -26,6 +27,17 @@ struct MaterialBakerBufferHeader
     //uint64 TextureCubeMapOffset = UINT64_MAX;
     //uint32 TextureCubeMapCount = UINT32_MAX;
     //uint32 TextureCubeMapSize = UINT32_MAX;
+};
+
+struct MemoryPoolSubBufferHeader
+{
+    uint32					ActiveCount = UINT32_MAX;
+    size_t					Offset = UINT32_MAX;
+    uint32					Count = UINT32_MAX;
+    uint32					Size = UINT32_MAX;
+    Vector<byte>			IsActive;         // 0 = inactive, 1 = active
+    Vector<uint32>			FreeIndices;
+    bool					IsDirty = true;
 };
 
 struct ImportMaterialShader

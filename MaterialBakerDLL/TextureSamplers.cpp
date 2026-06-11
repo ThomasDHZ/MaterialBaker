@@ -1,4 +1,5 @@
 #include "TextureSamplers.h"
+#include "VulkanError.h"
 
 VkSampler TextureSamplers::GetImportAlbedoMapSamplerSettings()
 {

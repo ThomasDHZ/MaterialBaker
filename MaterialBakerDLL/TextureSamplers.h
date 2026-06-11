@@ -1,6 +1,5 @@
 #pragma once
-#include <Platform.h>
-#include <VulkanSystem.h>
+#include "VulkanSystem.h"
 
 class TextureSamplers
 {

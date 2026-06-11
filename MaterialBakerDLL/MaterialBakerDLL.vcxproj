@@ -145,23 +145,32 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="BufferSystem.cpp" />
+    <ClCompile Include="ConfigSystem.cpp" />
     <ClCompile Include="MaterialBakerSystem.cpp" />
     <ClCompile Include="MaterialMemoryPoolSystem.cpp" />
+    <ClCompile Include="MemorySystem.cpp" />
     <ClCompile Include="TextureBakerSystem.cpp" />
     <ClCompile Include="TextureSamplers.cpp" />
     <ClCompile Include="VkGuid.cpp" />
+    <ClCompile Include="VulkanSystem.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="BufferSystem.h" />
+    <ClInclude Include="ConfigSystem.h" />
     <ClInclude Include="DLL.h" />
     <ClInclude Include="MaterialBakerSystem.h" />
     <ClInclude Include="MaterialMemoryPoolSystem.h" />
+    <ClInclude Include="MemorySystem.h" />
     <ClInclude Include="Texture.h" />
     <ClInclude Include="TextureBakerSystem.h" />
     <ClInclude Include="TextureSamplers.h" />
     <ClInclude Include="TypeDef.h" />
     <ClInclude Include="VkGuid.h" />
+    <ClInclude Include="VulkanError.h" />
     <ClInclude Include="VulkanPipeline.h" />
     <ClInclude Include="VulkanRenderPass.h" />
+    <ClInclude Include="VulkanSystem.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

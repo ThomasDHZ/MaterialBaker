@@ -1,5 +1,8 @@
 #pragma once
+#include "VkGuid.h"
 #include "TypeDef.h"
+#include <vulkan/vulkan_core.h>
+#include <vma/vk_mem_alloc.h>
 
 struct TextureLoader
 {
@@ -7,7 +10,6 @@ struct TextureLoader
     VkGuid TextureId;
     VkFormat TextureByteFormat;
     VkImageAspectFlags ImageType;
-    TextureTypeEnum TextureType;
     VkSamplerCreateInfo SamplerCreateInfo;
     uint32 MipMapCount;
     bool UsingSRGBFormat;
@@ -17,7 +19,7 @@ struct TextureLoader
 
 struct Texture
 {
-    TextureGuid           textureGuid = TextureGuid();
+    VkGuid                textureGuid = VkGuid();
     size_t                textureIndex = SIZE_MAX;
     size_t                bindlessTextureIndex = SIZE_MAX;
     int                   width = 1;
@@ -33,10 +35,7 @@ struct Texture
     VkDescriptorSet       ImGuiDescriptorSet = VK_NULL_HANDLE;
     VmaAllocation         TextureAllocation = VK_NULL_HANDLE;
 
-    TextureUsageEnum      textureUsage = TextureUsageEnum::kUse_Undefined;
-    TextureTypeEnum       textureType = TextureTypeEnum::TextureType_UNKNOWN;
     VkFormat              textureByteFormat = VK_FORMAT_UNDEFINED;
     VkImageLayout         textureImageLayout = VK_IMAGE_LAYOUT_UNDEFINED;
     VkSampleCountFlagBits sampleCount = VK_SAMPLE_COUNT_1_BIT;
-    ColorChannelUsed      colorChannels = ColorChannelUsed::ChannelRGBA;
 };

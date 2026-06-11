@@ -1,5 +1,5 @@
 #pragma once
-#include <DLL.h>
+#include "DLL.h"
 #include <TextureSystem.h>
 #include <MaterialSystem.h>
 #include <ktx/include/ktx.h>
@@ -28,8 +28,8 @@ struct RawMipReadback
 
 struct ImportTexture
 {
-    TextureGuid              textureGuid = TextureGuid();
-    RenderPassGuid           renderPassGuid = RenderPassGuid();
+    VkGuid                   textureGuid = VkGuid();
+    VkGuid                   renderPassGuid = VkGuid();
     size_t                   textureIndex = SIZE_MAX;
 
     int                      width = 1;
