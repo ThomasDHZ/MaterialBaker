@@ -1,11 +1,10 @@
 #pragma once
-#include <DLL.h>
-#include <Platform.h>
-#include <JsonStruct.h>
-#include <RenderSystem.h>
-#include <VulkanSystem.h>
-#include <TextureSystem.h>
-#include <MaterialSystem.h>
+#include "DLL.h"
+#include "TypeDef.h"
+#include "Texture.h"
+#include "VulkanPipeline.h"
+#include "VulkanRenderPass.h"
+#include <vulkan/vulkan.h>
 #include "TextureBakerSystem.h"
 
 class MaterialBakerSystem

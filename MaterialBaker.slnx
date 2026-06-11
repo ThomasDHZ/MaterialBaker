@@ -4,6 +4,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MaterialBaker/MaterialBaker.csproj" />
-  <Project Path="MaterialBakerDLL/MaterialBakerDLL.vcxproj" />
+  <Project Path="MaterialBaker/MaterialBaker.csproj" Id="b1083e1c-1238-4b2f-ae52-980db83c979a" />
+  <Project Path="MaterialBakerDLL/MaterialBakerDLL.vcxproj" Id="6e1b8557-12db-4aac-9c52-76fa2c100227" />
+  <Project Path="MaterialBakerInterlopDLL/MaterialBakerInterlopDLL.vcxproj" Id="a2518afa-8875-4841-afcb-670d10f486ef" />
 </Solution>
