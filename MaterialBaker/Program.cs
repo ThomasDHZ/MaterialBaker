@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using VulkanEngineCoreCS;
 
 namespace MaterialBaker
 {
@@ -14,9 +15,10 @@ namespace MaterialBaker
         [STAThread]
         static void Main()
         {
+            DLLSystem.SetSharedDllDirectory();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new RenderViewForm());
         }
     }
 }

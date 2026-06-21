@@ -71,8 +71,8 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <IncludePath>$(SolutionDir)\External\stb;$(SolutionDir)External\SPIRV-Reflect;$(SolutionDir)External\VulkanMemoryAllocator\include;$(SolutionDir)External\json\include;$(SolutionDir)\External\glfw;C:\VulkanSDK\1.4.328.1\Include;$(SolutionDir)External\ktx\include;$(SolutionDir)External\glm;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)External\ktx\Release;C:\VulkanSDK\1.4.328.1\Lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)\External\glfw\include;$(SolutionDir)External\VulkanMemoryAllocator\include;$(SolutionDir)External\json\include;$(SolutionDir)External\SPIRV-Reflect;C:\VulkanSDK\1.4.328.1\Include;C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Host.win-x64\8.0.26\runtimes\win-x64\native;$(SolutionDir)/../VulkanEngineCore/VulkanEngineCore;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)/../VulkanEngineCore/x64/Debug;$(LibraryPath);$(SolutionDir)External\ktx\Release;C:\VulkanSDK\1.4.328.1\Lib</LibraryPath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
@@ -112,7 +112,7 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
@@ -144,50 +144,6 @@
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <ClCompile Include="BufferSystem.cpp" />
-    <ClCompile Include="ConfigSystem.cpp" />
-    <ClCompile Include="FileSystem.cpp" />
-    <ClCompile Include="from_json.cpp" />
-    <ClCompile Include="MaterialBakerSystem.cpp" />
-    <ClCompile Include="MaterialMemoryPoolSystem.cpp" />
-    <ClCompile Include="MaterialSystem.cpp" />
-    <ClCompile Include="MemorySystem.cpp" />
-    <ClCompile Include="Platform.cpp" />
-    <ClCompile Include="PushConstantRegistry.cpp" />
-    <ClCompile Include="RenderSystem.cpp" />
-    <ClCompile Include="ShaderSystem.cpp" />
-    <ClCompile Include="TextureSystem.cpp" />
-    <ClCompile Include="TextureBakerSystem.cpp" />
-    <ClCompile Include="TextureSamplers.cpp" />
-    <ClCompile Include="VkGuid.cpp" />
-    <ClCompile Include="VulkanSystem.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="BufferSystem.h" />
-    <ClInclude Include="ConfigSystem.h" />
-    <ClInclude Include="DLL.h" />
-    <ClInclude Include="FileSystem.h" />
-    <ClInclude Include="from_json.h" />
-    <ClInclude Include="MaterialBakerSystem.h" />
-    <ClInclude Include="MaterialMemoryPoolSystem.h" />
-    <ClInclude Include="MaterialSystem.h" />
-    <ClInclude Include="MemorySystem.h" />
-    <ClInclude Include="Pixel.h" />
-    <ClInclude Include="Platform.h" />
-    <ClInclude Include="PushConstantRegistry.h" />
-    <ClInclude Include="RenderEnum.h" />
-    <ClInclude Include="RenderStruct.h" />
-    <ClInclude Include="RenderSystem.h" />
-    <ClInclude Include="ShaderSystem.h" />
-    <ClInclude Include="TextureSystem.h" />
-    <ClInclude Include="TextureBakerSystem.h" />
-    <ClInclude Include="TextureSamplers.h" />
-    <ClInclude Include="TypeDef.h" />
-    <ClInclude Include="VkGuid.h" />
-    <ClInclude Include="VulkanError.h" />
-    <ClInclude Include="VulkanSystem.h" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

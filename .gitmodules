@@ -19,3 +19,6 @@
 [submodule "External/glfw"]
 	path = External/glfw
 	url = https://github.com/glfw/glfw.git
+[submodule "External/LodePNG"]
+	path = External/LodePNG
+	url = https://github.com/lvandeve/lodepng.git

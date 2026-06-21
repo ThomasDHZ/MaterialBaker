@@ -4,7 +4,11 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MaterialBaker/MaterialBaker.csproj" Id="b1083e1c-1238-4b2f-ae52-980db83c979a" />
+  <Project Path="../VulkanEngineCore/VulkanCS/VulkanCS.csproj" />
+  <Project Path="../VulkanEngineCore/VulkanEngineCore/VulkanEngineCore.vcxproj" Id="526bff96-6c33-482d-9bec-29a6d553f16a" />
+  <Project Path="../VulkanEngineCore/VulkanEngineCoreCS/VulkanEngineCoreCS.csproj" />
+  <Project Path="../VulkanEngineCore/VulkanEngineCoreInterlopDLL/VulkanEngineCoreInterlopDLL.vcxproj" Id="cc0fad43-a37e-4138-82ad-cef9a3db650c" />
+  <Project Path="MaterialBaker/MaterialBaker.csproj" Id="ed2dca27-ac93-4e2b-89f3-512e2f276cd4" />
   <Project Path="MaterialBakerDLL/MaterialBakerDLL.vcxproj" Id="6e1b8557-12db-4aac-9c52-76fa2c100227" />
   <Project Path="MaterialBakerInterlopDLL/MaterialBakerInterlopDLL.vcxproj" Id="a2518afa-8875-4841-afcb-670d10f486ef" />
 </Solution>
