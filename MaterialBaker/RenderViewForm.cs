@@ -34,7 +34,7 @@ namespace MaterialBaker
 #endif
             LogVulkanMessageDelegate callback = LogVulkanMessage;
             _callbackHandle = GCHandle.Alloc(callback);
-          //  VulkanSystem.CreateLogMessageCallback(callback);
+            VulkanSystem.CreateLogMessageCallback(callback);
             InitializeComponent();
         }
 

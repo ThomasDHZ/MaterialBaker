@@ -6,14 +6,14 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-	<EnableNativeCodeDebugging>true</EnableNativeCodeDebugging>
+    <EnableNativeCodeDebugging>true</EnableNativeCodeDebugging>
     <RootNamespace>MaterialBaker</RootNamespace>
     <AssemblyName>MaterialBaker</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
 
   <PropertyGroup>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
 
   <ItemGroup>
@@ -23,11 +23,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\VulkanEngineCore\VulkanCS\VulkanCS.csproj" />
     <ProjectReference Include="..\..\VulkanEngineCore\VulkanEngineCoreCS\VulkanEngineCoreCS.csproj" />
+    <ProjectReference Include="..\..\VulkanEngineCore\VulkanEngineCore\VulkanEngineCore.vcxproj" />
     <ProjectReference Include="..\..\VulkanEngineCore\VulkanEngineCoreInterlopDLL\VulkanEngineCoreInterlopDLL.vcxproj" />
-    <ProjectReference Include="..\..\VulkanEngineCore\VulkanEngineCore\VulkanEngineCore.vcxproj">
-      <Project>{ED2DCA27-AC93-4E2B-89F3-512E2F276CD4}</Project>   <!-- Change this GUID if needed -->
-    </ProjectReference>
     <ProjectReference Include="..\MaterialBakerDLL\MaterialBakerDLL.vcxproj" />
     <ProjectReference Include="..\MaterialBakerInterlopDLL\MaterialBakerInterlopDLL.vcxproj" />
   </ItemGroup>

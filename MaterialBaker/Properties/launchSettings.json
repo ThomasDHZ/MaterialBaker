@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "MaterialBaker": {
+      "commandName": "Project",
+      "debugEngines": "managed,native"
+    }
+  }
+}
